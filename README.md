@@ -1,13 +1,18 @@
 # 🎆 Réveillon 2027
 
+**[🎇 Abrir o site e soltar fogos](https://vitormenoli.github.io/reveillon-2027/)**
+
 Acompanhe a contagem regressiva até a meia-noite de **1º de janeiro de 2027** no seu horário local. Enquanto espera a virada, clique no céu para soltar fogos e escolha três metas para o ano novo.
 
 ## Como testar
 
+1. Clique no **alto-falante** ao lado de “Horário local”. O som começa desligado.
+2. Clique ou toque em uma área livre do céu. Experimente lançar fogos de lados diferentes da tela e ouvir a subida e a explosão de cada foguete.
+
+## Como rodar no computador
+
 1. Abra o [código do site](./index.html) no GitHub e clique em **Download raw file** para baixar o arquivo.
 2. Abra o `index.html` no navegador. Você também pode usar o **Live Server** no VS Code.
-3. Clique no **alto-falante** ao lado de “Horário local”. O som começa desligado.
-4. Clique ou toque em uma área livre do céu. Experimente lançar fogos de lados diferentes da tela e ouvir a subida e a explosão de cada foguete.
 
 ## Três metas para 2027
 
@@ -26,8 +31,3 @@ Todo o projeto está em um único arquivo HTML, com CSS e JavaScript incorporado
 | Assobios, explosões e estalos | Web Audio API |
 | Metas e marcações salvas | localStorage |
 
-## Sobre o projeto
-
-Criei este site durante uma gravação para o meu canal, **Vitor Menoli**, usando o **DeepSeek V4.1 Flash 1214 Free** pelo **OpenCode** no terminal integrado do VS Code. Primeiro vieram o contador, os fogos e a lista de metas. Depois, pedi ao modelo que adicionasse o som e a opção de marcar cada meta como concluída.
-
-[Mais projetos no GitHub](https://github.com/vitormenoli) · [Meu site](https://vitormenoli.com)
